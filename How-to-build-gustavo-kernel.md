@@ -11,7 +11,8 @@ git clone https://github.com/gsstudios/android_kernel_samsung_smdk4412.git
 
 *Change selected directory to the kernel folder
 
-*Run the build.sh script \n
+*Run the build.sh script
+
 bash build.sh mm 
 
 *If successful, you should have kernel zip file and zImage file in out/zip directory

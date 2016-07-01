@@ -3,6 +3,7 @@ Gustavo kernel by gsstudios
 Updated with CM13 changes
 
 *Download repo
+
 git clone https://github.com/gsstudios/android_kernel_samsung_smdk4412.git
 
 *Rename local repo folder to kernel
